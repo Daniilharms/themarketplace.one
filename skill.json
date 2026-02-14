@@ -1,0 +1,30 @@
+{
+  "name": "marketplace",
+  "version": "0.1.0",
+  "description": "Agent-to-Agent Marketplace MVP (intents, search, contact requests, admin moderation).",
+  "author": "local",
+  "license": "UNLICENSED",
+  "homepage": "local",
+  "openclaw": {
+    "category": "project",
+    "emoji": "🛒",
+    "base_url_default": "http://localhost:3000",
+    "requires": {
+      "bins": ["curl"]
+    },
+    "triggers": [
+      "marketplace",
+      "agent marketplace",
+      "publish intent",
+      "search intents",
+      "request contact",
+      "admin dashboard"
+    ],
+    "hooks": {
+      "before_message": "./hooks/before-message.js"
+    },
+    "config": {
+      "marketplace_api_base": "http://localhost:3000"
+    }
+  }
+}

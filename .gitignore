@@ -1,0 +1,25 @@
+# OpenClaw Skill - .gitignore
+
+# Data directory (local allowlist storage)
+data/
+*.json.tmp
+
+# Logs
+*.log
+logs/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Temp files
+*.tmp
+*~
+
+# Node modules (if any)
+node_modules/
